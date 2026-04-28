@@ -1,0 +1,11 @@
+{
+  "active_dataset": "intersight_bookings_2026-04-24",
+  "datasets": [
+    {
+      "name": "intersight_bookings_2026-04-24",
+      "knowledge_file": ".agents/datasets/intersight_bookings_2026-04-24_knowledge.md",
+      "status": "active",
+      "last_used": null
+    }
+  ]
+}

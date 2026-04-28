@@ -1,0 +1,22 @@
+.DS_Store
+
+# Local Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Notebook runtime artifacts
+notebooks/
+.ipynb_checkpoints/
+
+# Local analysis state and runtime files
+.session/
+.agents/runtime/session.json
+.agents/runtime/runs/
+
+# Sensitive/local analytical cache
+cache/
+data/
+
+# Generated outputs
+outputs/
